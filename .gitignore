@@ -1,0 +1,8 @@
+ttf/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
